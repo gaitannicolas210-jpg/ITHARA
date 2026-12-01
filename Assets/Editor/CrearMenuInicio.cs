@@ -13,7 +13,9 @@ public static class CrearMenuInicio
     private const string RutaEscena = "Assets/Scenes/MenuInicio.unity";
     private const string RutaJuego = "Assets/Scenes/SampleScene.unity";
     private const string RutaImagen = "Assets/Menú Inicio/Menú de ITHARA_ El Devorador Despierta(1).png";
-    private const string RutaVideo = "Assets/Menú Inicio/Pixel_art_menu_animation_e4cbec92.mp4";
+    private const string RutaPrologo = "Assets/ITHARA PROLOGO.mp4";
+    private const string RutaMusica ="Assets/musica intro.mp3";
+    private const string RutaVideo ="Assets/Menú Inicio/Pixel_art_menu_animation_e4cbec92.mp4";
 
     [MenuItem("Herramientas/Crear Menú de Inicio")]
     public static void Crear()
@@ -70,6 +72,19 @@ public static class CrearMenuInicio
         SerializedObject so = new SerializedObject(menu);
         so.FindProperty("imagenMenu").objectReferenceValue = imagen;
         so.FindProperty("videoFondo").objectReferenceValue = video;
+        AudioClip musica = AssetDatabase.LoadAssetAtPath<AudioClip>(RutaMusica);
+        if (musica == null)
+        {
+            Debug.LogWarning("No encontré la música '" + RutaMusica + "': el menú quedará sin música.");
+        }
+        so.FindProperty("musica").objectReferenceValue = musica;
+
+        VideoClip prologo = AssetDatabase.LoadAssetAtPath<VideoClip>(RutaPrologo);
+        if (prologo == null)
+        {
+            Debug.LogWarning("No encontré el video '" + RutaPrologo + "': al iniciar se entrará directo al juego.");
+        }
+        so.FindProperty("videoPrologo").objectReferenceValue = prologo;
         so.FindProperty("escenaJuego").stringValue = System.IO.Path.GetFileNameWithoutExtension(RutaJuego);
         so.ApplyModifiedPropertiesWithoutUndo();
 

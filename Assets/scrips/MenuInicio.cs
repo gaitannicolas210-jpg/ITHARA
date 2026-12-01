@@ -91,6 +91,29 @@ public class MenuInicio : MonoBehaviour
     [SerializeField] private VideoClip videoFondo;
     [SerializeField] private string escenaJuego = "SampleScene";
 
+    [Header("Música de ambientación")]
+    [SerializeField] private AudioClip musica;
+    [Range(0f, 1f)] [SerializeField] private float volumenMusicaBase = 0.8f; // Se multiplica por el volumen de "Música" de Opciones
+    [SerializeField] private float duracionEntradaMusica = 3f;
+    [SerializeField] private float duracionSalidaMusica = 0.8f;
+
+    [Header("Intro del prólogo (al pulsar Iniciar)")]
+    [SerializeField] private VideoClip videoPrologo;
+    [SerializeField] private float esperaParaSaltar = 0.6f; // Para que el Enter de "Iniciar" no salte la intro sin querer
+
+    private AudioSource fuenteMusica;
+    private float nivelMusica;
+
+    private bool prologoActivo;
+    private bool prologoTerminado;
+    private float inicioPrologo;
+    private Image negroPrologo;
+    private RawImage imagenPrologo;
+    private Text textoSaltar;
+    private VideoPlayer reproductorPrologo;
+    private RenderTexture texturaPrologo;
+    private bool prologoListo;
+
     private RectTransform parallax;
     private RectTransform contenedor;
     private Image fundido;
@@ -136,7 +159,48 @@ public class MenuInicio : MonoBehaviour
 
         Construir();
         IniciarVideo();
+        IniciarMusica();
         inicio = Time.unscaledTime;
+    }
+
+    // Música del menú: en bucle, entra con un fundido suave y sale al empezar la partida.
+    // Al ser un sonido en bucle, el volumen sigue el deslizador "Música" de Opciones.
+    private void IniciarMusica()
+    {
+#if UNITY_EDITOR
+        // Si todavía no se asignó en el Inspector, en el editor se busca sola
+        if (musica == null)
+        {
+            musica = UnityEditor.AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/musica intro.mp3");
+        }
+#endif
+        if (musica == null)
+        {
+            Debug.LogWarning("MenuInicio: no hay música asignada. Arrastra el clip al campo 'Musica' del MenuInicio o usa Herramientas > Crear Menú de Inicio.");
+            return;
+        }
+
+        GameObject go = new GameObject("Música del menú");
+        go.transform.SetParent(transform);
+        fuenteMusica = go.AddComponent<AudioSource>();
+        fuenteMusica.clip = musica;
+        fuenteMusica.loop = true;
+        fuenteMusica.playOnAwake = false;
+        fuenteMusica.spatialBlend = 0f;
+        fuenteMusica.volume = 0f;
+        fuenteMusica.ignoreListenerPause = true;
+        fuenteMusica.Play();
+    }
+
+    private void ActualizarMusica(float dt)
+    {
+        if (fuenteMusica == null)
+            return;
+
+        float objetivo = cargando ? 0f : 1f;
+        float duracion = cargando ? duracionSalidaMusica : duracionEntradaMusica;
+        nivelMusica = Mathf.MoveTowards(nivelMusica, objetivo, dt / Mathf.Max(0.01f, duracion));
+        fuenteMusica.volume = volumenMusicaBase * nivelMusica * MenuPausa.VolumenMusica;
     }
 
     private void OnDestroy()
@@ -145,6 +209,12 @@ public class MenuInicio : MonoBehaviour
         {
             texturaVideo.Release();
             Destroy(texturaVideo);
+        }
+
+        if (texturaPrologo != null)
+        {
+            texturaPrologo.Release();
+            Destroy(texturaPrologo);
         }
     }
 
@@ -446,7 +516,141 @@ public class MenuInicio : MonoBehaviour
         SistemaCheckpoint.Borrar();
         ArmaJugador.Olvidar();
         Habilidades.Reiniciar(); // El tutorial vuelve a empezar: dash, golpe y parry bloqueados
-        Cargar();
+
+        // Partida nueva: primero la intro del prólogo y después el juego
+        if (!IniciarPrologo())
+        {
+            Cargar();
+        }
+    }
+
+    // ------------------------------------------------------------ Intro del prólogo
+
+    private bool IniciarPrologo()
+    {
+#if UNITY_EDITOR
+        if (videoPrologo == null)
+        {
+            videoPrologo = UnityEditor.AssetDatabase.LoadAssetAtPath<VideoClip>("Assets/ITHARA PROLOGO.mp4");
+        }
+#endif
+        if (videoPrologo == null)
+        {
+            Debug.LogWarning("MenuInicio: no hay video del prólogo asignado. Usa Herramientas > Crear Menú de Inicio o arrástralo al campo 'Video Prologo'.");
+            return false;
+        }
+
+        cargando = true;            // Bloquea el menú; la música del menú baja sola
+        prologoActivo = true;
+        prologoListo = false;
+        prologoTerminado = false;
+        inicioPrologo = Time.unscaledTime;
+
+        // Pantalla propia, por encima del menú y por debajo del fundido de escena
+        GameObject canvasGo = new GameObject("CanvasPrologo");
+        canvasGo.transform.SetParent(transform);
+        Canvas canvas = canvasGo.AddComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = 500;
+
+        RectTransform fondo = NuevoRect("Negro", canvasGo.transform);
+        Estirar(fondo);
+        negroPrologo = fondo.gameObject.AddComponent<Image>();
+        negroPrologo.color = new Color(0f, 0f, 0f, 0f);
+
+        RectTransform marco = NuevoRect("Video", fondo);
+        Estirar(marco);
+        AspectRatioFitter ajuste = marco.gameObject.AddComponent<AspectRatioFitter>();
+        ajuste.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
+        ajuste.aspectRatio = videoPrologo.height > 0 ? (float)videoPrologo.width / videoPrologo.height : 16f / 9f;
+        imagenPrologo = marco.gameObject.AddComponent<RawImage>();
+        imagenPrologo.color = new Color(1f, 1f, 1f, 0f);
+        imagenPrologo.raycastTarget = false;
+
+        textoSaltar = NuevoTexto("Saltar", fondo, new Zona(0f, 0f, 1f, 1f), TextAnchor.LowerRight);
+        Ajustar(textoSaltar.rectTransform, new Zona(RefAncho - 520f, RefAlto - 70f, RefAncho - 30f, RefAlto - 20f));
+        textoSaltar.fontSize = 22;
+        textoSaltar.resizeTextForBestFit = false;
+        textoSaltar.color = new Color(1f, 1f, 1f, 0f);
+        textoSaltar.text = "Enter / Espacio / clic: saltar";
+
+        int ancho = Mathf.Max(16, (int)videoPrologo.width);
+        int alto = Mathf.Max(16, (int)videoPrologo.height);
+        texturaPrologo = new RenderTexture(ancho, alto, 0);
+        imagenPrologo.texture = texturaPrologo;
+
+        GameObject go = new GameObject("Video del prólogo");
+        go.transform.SetParent(transform);
+        AudioSource sonido = go.AddComponent<AudioSource>();
+        sonido.playOnAwake = false;
+        sonido.spatialBlend = 0f;
+        sonido.volume = Mathf.Max(MenuPausa.VolumenMusica, MenuPausa.VolumenSonido);
+
+        reproductorPrologo = go.AddComponent<VideoPlayer>();
+        reproductorPrologo.playOnAwake = false;
+        reproductorPrologo.source = VideoSource.VideoClip;
+        reproductorPrologo.clip = videoPrologo;
+        reproductorPrologo.isLooping = false;
+        reproductorPrologo.renderMode = VideoRenderMode.RenderTexture;
+        reproductorPrologo.targetTexture = texturaPrologo;
+        reproductorPrologo.audioOutputMode = VideoAudioOutputMode.AudioSource;
+        reproductorPrologo.SetTargetAudioSource(0, sonido);
+        reproductorPrologo.sendFrameReadyEvents = true;
+        reproductorPrologo.frameReady += AlLlegarFotogramaPrologo;
+        reproductorPrologo.loopPointReached += AlTerminarPrologo;
+        reproductorPrologo.errorReceived += AlFallarPrologo;
+        reproductorPrologo.Play();
+        return true;
+    }
+
+    private void AlLlegarFotogramaPrologo(VideoPlayer vp, long fotograma)
+    {
+        prologoListo = true;
+        vp.sendFrameReadyEvents = false;
+        vp.frameReady -= AlLlegarFotogramaPrologo;
+    }
+
+    private void AlTerminarPrologo(VideoPlayer vp)
+    {
+        prologoTerminado = true;
+    }
+
+    private void AlFallarPrologo(VideoPlayer vp, string mensaje)
+    {
+        Debug.LogWarning("MenuInicio: no se pudo reproducir la intro del prólogo (" + mensaje + "). Se empieza la partida directamente.");
+        prologoTerminado = true;
+    }
+
+    private void ActualizarPrologo(float dt)
+    {
+        float t = Time.unscaledTime - inicioPrologo;
+
+        // Fondo negro que cubre el menú, y el video aparece cuando llega su primer cuadro
+        negroPrologo.color = new Color(0f, 0f, 0f, Mathf.MoveTowards(negroPrologo.color.a, 1f, dt * 2.5f));
+        imagenPrologo.color = new Color(1f, 1f, 1f, Mathf.MoveTowards(imagenPrologo.color.a, prologoListo ? 1f : 0f, dt * 2f));
+        textoSaltar.color = new Color(1f, 1f, 1f, t > esperaParaSaltar ? 0.55f : 0f);
+
+        bool saltar = false;
+        if (t > esperaParaSaltar)
+        {
+            Keyboard teclado = Keyboard.current;
+            Mouse raton = Mouse.current;
+            saltar = (teclado != null && (teclado.enterKey.wasPressedThisFrame || teclado.numpadEnterKey.wasPressedThisFrame
+                                          || teclado.spaceKey.wasPressedThisFrame || teclado.escapeKey.wasPressedThisFrame))
+                     || (raton != null && raton.leftButton.wasPressedThisFrame);
+        }
+
+        // Si el video no llega a empezar en unos segundos, no se deja al jugador esperando
+        if (!prologoListo && t > 6f)
+        {
+            prologoTerminado = true;
+        }
+
+        if (saltar || prologoTerminado)
+        {
+            prologoActivo = false;
+            Cargar();
+        }
     }
 
     private void Continuar()
@@ -528,6 +732,12 @@ public class MenuInicio : MonoBehaviour
         }
 
         Animar(t, dt);
+        ActualizarMusica(dt);
+
+        if (prologoActivo)
+        {
+            ActualizarPrologo(dt);
+        }
     }
 
     private void ManejarMenu()
