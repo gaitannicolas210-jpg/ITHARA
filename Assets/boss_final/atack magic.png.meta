@@ -1,0 +1,657 @@
+fileFormatVersion: 2
+guid: 95a221ae3d558954db0fd7d31388725f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4039812257657878525
+    second: atack magic_0
+  - first:
+      213: 3441771441556641061
+    second: atack magic_1
+  - first:
+      213: -8537268175309824644
+    second: atack magic_2
+  - first:
+      213: -3991158639241999607
+    second: atack magic_3
+  - first:
+      213: -4818360352624725141
+    second: atack magic_4
+  - first:
+      213: 5715476026389175196
+    second: atack magic_5
+  - first:
+      213: -2811307120595473301
+    second: atack magic_6
+  - first:
+      213: 1680499794905970087
+    second: atack magic_7
+  - first:
+      213: -4736761283780559688
+    second: atack magic_8
+  - first:
+      213: -3778514289143256479
+    second: atack magic_9
+  - first:
+      213: 3666671748371685062
+    second: atack magic_10
+  - first:
+      213: -6987746973734893413
+    second: atack magic_11
+  - first:
+      213: 1370650910280759228
+    second: atack magic_12
+  - first:
+      213: 3847182888176306261
+    second: atack magic_13
+  - first:
+      213: 2617817010948774039
+    second: atack magic_14
+  - first:
+      213: 5588574893064029525
+    second: atack magic_15
+  - first:
+      213: -4475294498303455396
+    second: atack magic_16
+  - first:
+      213: 5619760089517466679
+    second: atack magic_17
+  - first:
+      213: -8058209188579020451
+    second: atack magic_18
+  - first:
+      213: 2118074007582061099
+    second: atack magic_19
+  - first:
+      213: 2407963923696672065
+    second: atack magic_20
+  - first:
+      213: 1000616660979255364
+    second: atack magic_21
+  - first:
+      213: 6000754394510468549
+    second: atack magic_22
+  - first:
+      213: 1405126046800149829
+    second: atack magic_23
+  - first:
+      213: 5370911966920646944
+    second: atack magic_24
+  - first:
+      213: 5698808463333371556
+    second: atack magic_25
+  - first:
+      213: 6099216766056926978
+    second: atack magic_26
+  - first:
+      213: -8291950391948505888
+    second: atack magic_27
+  - first:
+      213: -3859886771492796776
+    second: atack magic_28
+  - first:
+      213: 6936090145619971936
+    second: atack magic_29
+  - first:
+      213: -4479119361915639861
+    second: atack magic_30
+  - first:
+      213: 2424872465005620526
+    second: atack magic_31
+  - first:
+      213: -5850523271659808226
+    second: atack magic_32
+  - first:
+      213: -1367956945327905825
+    second: atack magic_33
+  - first:
+      213: 4789336665165153004
+    second: atack magic_34
+  - first:
+      213: 155554998766921976
+    second: atack magic_35
+  - first:
+      213: -9120587806957345851
+    second: atack magic_36
+  - first:
+      213: 2549507739166463619
+    second: atack magic_37
+  - first:
+      213: -7114455965936442575
+    second: atack magic_38
+  - first:
+      213: -8547936868007385531
+    second: atack magic_39
+  - first:
+      213: 1833708922252743894
+    second: atack magic_40
+  - first:
+      213: -3779361824286445846
+    second: atack magic_41
+  - first:
+      213: 1202499181744350418
+    second: atack magic_42
+  - first:
+      213: 2113848328459074263
+    second: atack magic_43
+  - first:
+      213: 6266103001909212728
+    second: atack magic_44
+  - first:
+      213: -501533741977192410
+    second: atack magic_45
+  - first:
+      213: -5057299901823712807
+    second: atack magic_46
+  - first:
+      213: -6053388787188296709
+    second: atack magic_47
+  - first:
+      213: -7496523424401619455
+    second: atack magic_48
+  - first:
+      213: 2559615441034206415
+    second: atack magic_49
+  - first:
+      213: -1134492504267237815
+    second: atack magic_50
+  - first:
+      213: -6939493409268462380
+    second: atack magic_51
+  - first:
+      213: -5161816906599892992
+    second: atack magic_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 157.22223
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AtaqueMagia_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 946
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfb90683e3868784a891b530d8f92297
+      internalID: 1435869526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 946
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f100052d305299045ae0545785ed145d
+      internalID: 466775593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 946
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89eea33f0b34461478b58c7b14b34799
+      internalID: -146657054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_3
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 946
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c37081810277c14385d5d9110cefd87
+      internalID: 323891487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f275dfe276dfb6e4f8b5d66dd7114ae9
+      internalID: 2143629570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 631
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de34083580956de4daa6c1ba37229d2f
+      internalID: 2010859347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_6
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 631
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1d9c0103fc3ee42958bc6332e6eb35
+      internalID: -648653144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_7
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 631
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d370e3010eb6c24aad4ceb07142b0b3
+      internalID: 905551288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.050632913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e258db8ddf9c17e44b9f5e171dcbc1df
+      internalID: 2095804302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_9
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 315
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.050632913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5cc8fc82fbcfda40a38f8540ae4f1f0
+      internalID: -1799469943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 315
+        width: 311
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.050632913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9485d5a3aad9a754488a3ebf52baa9d4
+      internalID: 1197098638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_11
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 315
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.050632913}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cc6e304d76eec5409c8971675e7c980
+      internalID: 1245486710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7615aafeb8355e740812fe424655a152
+      internalID: -1974794924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a33f5891153ef4ba4c8873cf485f53
+      internalID: -1744439862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce3b0b05128a4a24db8289ce7edd0e78
+      internalID: -163043885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMagia_15
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 0
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.05079365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d773baf8979a5498d8aae581e5a062
+      internalID: 1452328274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ca7bd1fe571d8a547bb6de82289ecaa2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AtaqueMagia_0: 1435869526
+      AtaqueMagia_1: 466775593
+      AtaqueMagia_10: 1197098638
+      AtaqueMagia_11: 1245486710
+      AtaqueMagia_12: -1974794924
+      AtaqueMagia_13: -1744439862
+      AtaqueMagia_14: -163043885
+      AtaqueMagia_15: 1452328274
+      AtaqueMagia_2: -146657054
+      AtaqueMagia_3: 323891487
+      AtaqueMagia_4: 2143629570
+      AtaqueMagia_5: 2010859347
+      AtaqueMagia_6: -648653144
+      AtaqueMagia_7: 905551288
+      AtaqueMagia_8: 2095804302
+      AtaqueMagia_9: -1799469943
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

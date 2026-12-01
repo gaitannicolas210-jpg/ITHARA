@@ -1,0 +1,711 @@
+fileFormatVersion: 2
+guid: 62808d55ad6a14842943cdfc25096c88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2665876330962486840
+    second: ATACK melee_0
+  - first:
+      213: 557408175288445
+    second: ATACK melee_1
+  - first:
+      213: -4920880418297596063
+    second: ATACK melee_2
+  - first:
+      213: 5102656232959738153
+    second: ATACK melee_3
+  - first:
+      213: 1429209981250282983
+    second: ATACK melee_4
+  - first:
+      213: -7981250379965164763
+    second: ATACK melee_5
+  - first:
+      213: -5521895004838007603
+    second: ATACK melee_6
+  - first:
+      213: 5521942853619986761
+    second: ATACK melee_7
+  - first:
+      213: 2794414768004259098
+    second: ATACK melee_8
+  - first:
+      213: 316152471224820432
+    second: ATACK melee_9
+  - first:
+      213: 316024456955726426
+    second: ATACK melee_10
+  - first:
+      213: -869440455848611842
+    second: ATACK melee_11
+  - first:
+      213: 8779877648998544917
+    second: ATACK melee_12
+  - first:
+      213: -4633645646421528221
+    second: ATACK melee_13
+  - first:
+      213: -3984645569359837422
+    second: ATACK melee_14
+  - first:
+      213: 4430167603226312396
+    second: ATACK melee_15
+  - first:
+      213: 5821931452313571234
+    second: ATACK melee_16
+  - first:
+      213: 2978131146727899573
+    second: ATACK melee_17
+  - first:
+      213: 3007484559011750862
+    second: ATACK melee_18
+  - first:
+      213: -6199209473271131030
+    second: ATACK melee_19
+  - first:
+      213: 7554820901233683324
+    second: ATACK melee_20
+  - first:
+      213: 3055780415559517284
+    second: ATACK melee_21
+  - first:
+      213: -8075740407785198206
+    second: ATACK melee_22
+  - first:
+      213: -5463901604361423120
+    second: ATACK melee_23
+  - first:
+      213: 6386016625972393841
+    second: ATACK melee_24
+  - first:
+      213: 3131018144992620223
+    second: ATACK melee_25
+  - first:
+      213: -2702756079486941686
+    second: ATACK melee_26
+  - first:
+      213: -5297007619450769445
+    second: ATACK melee_27
+  - first:
+      213: -7473534907060995101
+    second: ATACK melee_28
+  - first:
+      213: -5832642541943244400
+    second: ATACK melee_29
+  - first:
+      213: 799233045493065346
+    second: ATACK melee_30
+  - first:
+      213: 7171461634640264861
+    second: ATACK melee_31
+  - first:
+      213: 5249556915528830712
+    second: ATACK melee_32
+  - first:
+      213: -8880502622005264769
+    second: ATACK melee_33
+  - first:
+      213: -7978605260498632790
+    second: ATACK melee_34
+  - first:
+      213: 8801437565309772193
+    second: ATACK melee_35
+  - first:
+      213: -3210593870089790030
+    second: ATACK melee_36
+  - first:
+      213: 5417312833213269391
+    second: ATACK melee_37
+  - first:
+      213: 1294530506107566604
+    second: ATACK melee_38
+  - first:
+      213: -6073233064428467231
+    second: ATACK melee_39
+  - first:
+      213: -3321929044590657205
+    second: ATACK melee_40
+  - first:
+      213: -8370209952484809199
+    second: ATACK melee_41
+  - first:
+      213: 7412059415082953960
+    second: ATACK melee_42
+  - first:
+      213: 3175419575099331482
+    second: ATACK melee_43
+  - first:
+      213: 3685053368809015063
+    second: ATACK melee_44
+  - first:
+      213: 2248207950089818605
+    second: ATACK melee_45
+  - first:
+      213: -3796901648048063316
+    second: ATACK melee_46
+  - first:
+      213: -4111802617901517195
+    second: ATACK melee_47
+  - first:
+      213: -132676485312120135
+    second: ATACK melee_48
+  - first:
+      213: -8056978697253784707
+    second: ATACK melee_49
+  - first:
+      213: -7177310770568899134
+    second: ATACK melee_50
+  - first:
+      213: 5157943465045977050
+    second: ATACK melee_51
+  - first:
+      213: 3003384618795438708
+    second: ATACK melee_52
+  - first:
+      213: 8045994595777437569
+    second: ATACK melee_53
+  - first:
+      213: 2307706023802379308
+    second: ATACK melee_54
+  - first:
+      213: -1485744896461227033
+    second: ATACK melee_55
+  - first:
+      213: -2314163332977001586
+    second: ATACK melee_56
+  - first:
+      213: -3173933845095582433
+    second: ATACK melee_57
+  - first:
+      213: 3876062479303635457
+    second: ATACK melee_58
+  - first:
+      213: 1058191103221984508
+    second: ATACK melee_59
+  - first:
+      213: -8884376656861507145
+    second: ATACK melee_60
+  - first:
+      213: 7586428996335100612
+    second: ATACK melee_61
+  - first:
+      213: 3889180008516239503
+    second: ATACK melee_62
+  - first:
+      213: -696994755636245331
+    second: ATACK melee_63
+  - first:
+      213: -6290392734218664881
+    second: ATACK melee_64
+  - first:
+      213: 6325904075344783421
+    second: ATACK melee_65
+  - first:
+      213: -5523801383268195943
+    second: ATACK melee_66
+  - first:
+      213: 5597879551849771422
+    second: ATACK melee_67
+  - first:
+      213: 2784194747287921368
+    second: ATACK melee_68
+  - first:
+      213: -6533272373313359210
+    second: ATACK melee_69
+  - first:
+      213: 3753242730470367361
+    second: ATACK melee_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 151.66667
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AtaqueMelee_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 946
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0eb967d8e4a3f4da2441b947fc292d
+      internalID: 293650371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 946
+        width: 311
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41afb0d9d45815643a404cdad12c38ec
+      internalID: 1985980291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_2
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 946
+        width: 311
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026d99b1ad0b61648b8fa72a3dec4c0f
+      internalID: 435613905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_3
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 946
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e7e8aaec3b0be41892d266f2869014
+      internalID: -483026266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 631
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ced4774819394419e996a32e7c7044
+      internalID: -575176445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 631
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc297e5833058f448deb41cb7f2c581
+      internalID: -1811029248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_6
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 631
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8886c8f8dece904b8b9d2ba8c5499d1
+      internalID: -1418989578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_7
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 631
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1444c14a6b793e4b808495539d94275
+      internalID: -421306171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1759f21788cb17499e70e11389c0dda
+      internalID: 1178245872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_9
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 316
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cda6979a77f0064599176fa3e43a3a1
+      internalID: -1069921576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_10
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 316
+        width: 311
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73bf4c06a5fc88a4fb0d528f9d0e6db1
+      internalID: -1386523741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_11
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 316
+        width: 312
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.104761906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8aeb5e9360d950449e28420bf50f365
+      internalID: -1959125696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d98b6250e272e4ab3d3e55dbdbff30
+      internalID: 304665461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 311
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d1c2a671082faa48bc8296e5747d0f5
+      internalID: 1470328844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_14
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 0
+        width: 311
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a08524bec87452447b395239b01eeb82
+      internalID: 1122463366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AtaqueMelee_15
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 0
+        width: 312
+        height: 316
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10443038}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9431006176b6f6647bd1d5219dc82cba
+      internalID: 495484576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 44359529289427142b30e146a9ee96e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AtaqueMelee_0: 293650371
+      AtaqueMelee_1: 1985980291
+      AtaqueMelee_10: -1386523741
+      AtaqueMelee_11: -1959125696
+      AtaqueMelee_12: 304665461
+      AtaqueMelee_13: 1470328844
+      AtaqueMelee_14: 1122463366
+      AtaqueMelee_15: 495484576
+      AtaqueMelee_2: 435613905
+      AtaqueMelee_3: -483026266
+      AtaqueMelee_4: -575176445
+      AtaqueMelee_5: -1811029248
+      AtaqueMelee_6: -1418989578
+      AtaqueMelee_7: -421306171
+      AtaqueMelee_8: 1178245872
+      AtaqueMelee_9: -1069921576
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

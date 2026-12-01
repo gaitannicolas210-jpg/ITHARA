@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: 3ad0776a3165df34fbb984d72eddf9a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6923188316897733977
+    second: salto_0
+  - first:
+      213: 5104642928478132615
+    second: salto_1
+  - first:
+      213: -5006346630430571533
+    second: salto_2
+  - first:
+      213: -7582253496403596742
+    second: salto_3
+  - first:
+      213: 6712224338716393019
+    second: salto_4
+  - first:
+      213: 2660766232509888113
+    second: salto_5
+  - first:
+      213: -8186597611155590068
+    second: salto_6
+  - first:
+      213: -9001618934849657234
+    second: salto_7
+  - first:
+      213: -7911034182714390672
+    second: salto_8
+  - first:
+      213: -139484868333494089
+    second: salto_9
+  - first:
+      213: -3361870351596797369
+    second: salto_10
+  - first:
+      213: 1959711960559849329
+    second: salto_11
+  - first:
+      213: -6394728900010981633
+    second: salto_12
+  - first:
+      213: 4540535443669838223
+    second: salto_13
+  - first:
+      213: 385296796821207388
+    second: salto_14
+  - first:
+      213: -1793415903528155118
+    second: salto_15
+  - first:
+      213: -7711011905545156072
+    second: salto_16
+  - first:
+      213: 745791539870541277
+    second: salto_17
+  - first:
+      213: -4729412054883436517
+    second: salto_18
+  - first:
+      213: -1347242648402754806
+    second: salto_19
+  - first:
+      213: 1221787112297365678
+    second: salto_20
+  - first:
+      213: -3699790169018154772
+    second: salto_21
+  - first:
+      213: 2892387990117068413
+    second: salto_22
+  - first:
+      213: 3415132342317540550
+    second: salto_23
+  - first:
+      213: 6309800729633650604
+    second: salto_24
+  - first:
+      213: 8719459356941713392
+    second: salto_25
+  - first:
+      213: -4457126666779087080
+    second: salto_26
+  - first:
+      213: -5534878382090395372
+    second: salto_27
+  - first:
+      213: 6821362263693601125
+    second: salto_28
+  - first:
+      213: 6104887538422719384
+    second: salto_29
+  - first:
+      213: -8045927102667705752
+    second: salto_30
+  - first:
+      213: 5010221150015459012
+    second: salto_31
+  - first:
+      213: 5896358225683653188
+    second: salto_32
+  - first:
+      213: -152334669780491447
+    second: salto_33
+  - first:
+      213: -4292174314579111005
+    second: salto_34
+  - first:
+      213: -3866690993605753760
+    second: salto_35
+  - first:
+      213: -2123198870226380715
+    second: salto_36
+  - first:
+      213: 652368946730491839
+    second: salto_37
+  - first:
+      213: -2229193639781103692
+    second: salto_38
+  - first:
+      213: -3601182333755035487
+    second: salto_39
+  - first:
+      213: -7859770910866451513
+    second: salto_40
+  - first:
+      213: 1844503337743713629
+    second: salto_41
+  - first:
+      213: 1340040725555195051
+    second: salto_42
+  - first:
+      213: -5718007501024249460
+    second: salto_43
+  - first:
+      213: -8297805514581389501
+    second: salto_44
+  - first:
+      213: -7737906431544122543
+    second: salto_45
+  - first:
+      213: -5854959052122584817
+    second: salto_46
+  - first:
+      213: -5890507977897819013
+    second: salto_47
+  - first:
+      213: 8502174968011602324
+    second: salto_48
+  - first:
+      213: 3081479816851466652
+    second: salto_49
+  - first:
+      213: -4111681178098165315
+    second: salto_50
+  - first:
+      213: -8969506630244410045
+    second: salto_51
+  - first:
+      213: -1537404193209241773
+    second: salto_52
+  - first:
+      213: -2328333705123144110
+    second: salto_53
+  - first:
+      213: -3392934261431537754
+    second: salto_54
+  - first:
+      213: 5618444183638856692
+    second: salto_55
+  - first:
+      213: -5038375188802690443
+    second: salto_56
+  - first:
+      213: 485270904028948336
+    second: salto_57
+  - first:
+      213: -6647773800651858335
+    second: salto_58
+  - first:
+      213: -2753540006428926632
+    second: salto_59
+  - first:
+      213: 13987721373416261
+    second: salto_60
+  - first:
+      213: -6868923410663316336
+    second: salto_61
+  - first:
+      213: -1168420343420114940
+    second: salto_62
+  - first:
+      213: -1868908584751448672
+    second: salto_63
+  - first:
+      213: 4478534003291206455
+    second: salto_64
+  - first:
+      213: -3655120263554272508
+    second: salto_65
+  - first:
+      213: 1596340093649848564
+    second: salto_66
+  - first:
+      213: -2582823095345256061
+    second: salto_67
+  - first:
+      213: -8682542138711636778
+    second: salto_68
+  - first:
+      213: -8231204796740846702
+    second: salto_69
+  - first:
+      213: -6487292056726785888
+    second: salto_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: salto_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 286
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de2d5f71b141060800000000000000
+      internalID: 6923188316897733977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 958
+        width: 295
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7891629a2b557d640800000000000000
+      internalID: 5104642928478132615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_2
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 941
+        width: 278
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f346bea342e58ab0800000000000000
+      internalID: -5006346630430571533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_3
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 913
+        width: 341
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a66e51e9c66c690800000000000000
+      internalID: -7582253496403596742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_4
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1180
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3efbe1297c962d50800000000000000
+      internalID: 6712224338716393019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_5
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1763b178ac0fce420800000000000000
+      internalID: 2660766232509888113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_6
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1122
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44720cd8dc536e80800000000000000
+      internalID: -8186597611155590068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_7
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1083
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e662bd87543d31380800000000000000
+      internalID: -9001618934849657234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_8
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1105
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0770655435c563290800000000000000
+      internalID: -7911034182714390672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_9
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1075
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0a0735043701ef0800000000000000
+      internalID: -139484868333494089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_10
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1070
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742c7282abc3851d0800000000000000
+      internalID: -3361870351596797369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1081
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f014725ab423b10800000000000000
+      internalID: 1959711960559849329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_12
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1072
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6cbe732fb5147a0800000000000000
+      internalID: -6394728900010981633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_13
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1026
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89e202ede8330f30800000000000000
+      internalID: 4540535443669838223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_14
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 976
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59bf933569d85500800000000000000
+      internalID: 385296796821207388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_15
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 662
+        width: 90
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2180ba7dcb18c17e0800000000000000
+      internalID: -1793415903528155118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_16
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 626
+        width: 209
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a4c2fc68bfcf490800000000000000
+      internalID: -7711011905545156072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_17
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 939
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5a9724475995a00800000000000000
+      internalID: 745791539870541277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_18
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 616
+        width: 197
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18f8382bc0cd5eb0800000000000000
+      internalID: -4729412054883436517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_19
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 602
+        width: 373
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0382b303f1ad4de0800000000000000
+      internalID: -1347242648402754806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_20
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 862
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea082a3c7e8a4f010800000000000000
+      internalID: 1221787112297365678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_21
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 573
+        width: 293
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0c0309174b7acc0800000000000000
+      internalID: -3699790169018154772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_22
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 848
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ea88f6d83d32820800000000000000
+      internalID: 2892387990117068413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_23
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 844
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4e8cc65ccf46f20800000000000000
+      internalID: 3415132342317540550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_24
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 799
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca77055355ae09750800000000000000
+      internalID: 6309800729633650604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_25
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 827
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff77f3661eb10970800000000000000
+      internalID: 8719459356941713392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_26
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 813
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f26b359ea1522c0800000000000000
+      internalID: -4457126666779087080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_27
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 641
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4116380cf692033b0800000000000000
+      internalID: -5534878382090395372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_28
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 662
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56926b376d85aae50800000000000000
+      internalID: 6821362263693601125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_29
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 644
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89325610fdae8b450800000000000000
+      internalID: 6104887538422719384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_30
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 638
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862bdc4edef175090800000000000000
+      internalID: -8045927102667705752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_31
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 638
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce02d43791e78540800000000000000
+      internalID: 5010221150015459012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_32
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 630
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442a356e09214d150800000000000000
+      internalID: 5896358225683653188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_33
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 614
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943e1c8cc6cc2edf0800000000000000
+      internalID: -152334669780491447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_34
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 616
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3d479a3322f64c0800000000000000
+      internalID: -4292174314579111005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_35
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 606
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0644de52701c65ac0800000000000000
+      internalID: -3866690993605753760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_36
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 606
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55855a070e1e882e0800000000000000
+      internalID: -2123198870226380715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_37
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 314
+        width: 295
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfdd54c91ead0900800000000000000
+      internalID: 652368946730491839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_38
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 606
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7894502305011e0800000000000000
+      internalID: -2229193639781103692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_39
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 314
+        width: 298
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a07e115fb7060ec0800000000000000
+      internalID: -3601182333755035487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_40
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 33
+        width: 371
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c35bd9dffb7ce290800000000000000
+      internalID: -7859770910866451513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_41
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 567
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d558c39530ef89910800000000000000
+      internalID: 1844503337743713629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_42
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 298
+        width: 286
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac2647a0f7c89210800000000000000
+      internalID: 1340040725555195051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_43
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 539
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c893e6e197e85a0b0800000000000000
+      internalID: -5718007501024249460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_44
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 555
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f491029d548dc80800000000000000
+      internalID: -8297805514581389501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_45
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 492
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1532a92091f6d9490800000000000000
+      internalID: -7737906431544122543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_46
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 444
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0986c353c10fbea0800000000000000
+      internalID: -5854959052122584817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_47
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 355
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74cbce0436b04ea0800000000000000
+      internalID: -5890507977897819013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_48
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 322
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499bc82461bcdf570800000000000000
+      internalID: 8502174968011602324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_49
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 306
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99a7f9219d93ca20800000000000000
+      internalID: 3081479816851466652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_50
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 298
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db99ccdc0cf50f6c0800000000000000
+      internalID: -4111681178098165315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_51
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 306
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d55c50e39e58380800000000000000
+      internalID: -8969506630244410045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 294
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f2193280b0aaae0800000000000000
+      internalID: -1537404193209241773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_53
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 0
+        width: 167
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ed09bc4d810bfd0800000000000000
+      internalID: -2328333705123144110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_54
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 246
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afee190440e9e0d0800000000000000
+      internalID: -3392934261431537754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_55
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 0
+        width: 222
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3572c9739b8fd40800000000000000
+      internalID: 5618444183638856692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_56
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 11
+        width: 321
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5722642d578141ab0800000000000000
+      internalID: -5038375188802690443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_57
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 201
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0776a7ee0570cb600800000000000000
+      internalID: 485270904028948336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_58
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 197
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e5ff023fc5eb3a0800000000000000
+      internalID: -6647773800651858335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_59
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d1af9f3f579c9d0800000000000000
+      internalID: -2753540006428926632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_60
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 128
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bfdab22c1b13000800000000000000
+      internalID: 13987721373416261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_61
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0946c061d8eaca0a0800000000000000
+      internalID: -6868923410663316336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_62
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 80
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408aa1263efe8cfe0800000000000000
+      internalID: -1168420343420114940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_63
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 80
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad36384b8d4016e0800000000000000
+      internalID: -1868908584751448672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_64
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7333eac92f2f62e30800000000000000
+      internalID: 4478534003291206455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_65
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 82
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403f3876c77664dc0800000000000000
+      internalID: -3655120263554272508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_66
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 60
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f886be7bd6572610800000000000000
+      internalID: 1596340093649848564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_67
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38965444418f72cd0800000000000000
+      internalID: -2582823095345256061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_68
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 33
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d48bba4de9618780800000000000000
+      internalID: -8682542138711636778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_69
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b35c029d2e4cd80800000000000000
+      internalID: -8231204796740846702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: salto_70
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 21
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0369cde3288f5a0800000000000000
+      internalID: -6487292056726785888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      salto_0: 6923188316897733977
+      salto_1: 5104642928478132615
+      salto_10: -3361870351596797369
+      salto_11: 1959711960559849329
+      salto_12: -6394728900010981633
+      salto_13: 4540535443669838223
+      salto_14: 385296796821207388
+      salto_15: -1793415903528155118
+      salto_16: -7711011905545156072
+      salto_17: 745791539870541277
+      salto_18: -4729412054883436517
+      salto_19: -1347242648402754806
+      salto_2: -5006346630430571533
+      salto_20: 1221787112297365678
+      salto_21: -3699790169018154772
+      salto_22: 2892387990117068413
+      salto_23: 3415132342317540550
+      salto_24: 6309800729633650604
+      salto_25: 8719459356941713392
+      salto_26: -4457126666779087080
+      salto_27: -5534878382090395372
+      salto_28: 6821362263693601125
+      salto_29: 6104887538422719384
+      salto_3: -7582253496403596742
+      salto_30: -8045927102667705752
+      salto_31: 5010221150015459012
+      salto_32: 5896358225683653188
+      salto_33: -152334669780491447
+      salto_34: -4292174314579111005
+      salto_35: -3866690993605753760
+      salto_36: -2123198870226380715
+      salto_37: 652368946730491839
+      salto_38: -2229193639781103692
+      salto_39: -3601182333755035487
+      salto_4: 6712224338716393019
+      salto_40: -7859770910866451513
+      salto_41: 1844503337743713629
+      salto_42: 1340040725555195051
+      salto_43: -5718007501024249460
+      salto_44: -8297805514581389501
+      salto_45: -7737906431544122543
+      salto_46: -5854959052122584817
+      salto_47: -5890507977897819013
+      salto_48: 8502174968011602324
+      salto_49: 3081479816851466652
+      salto_5: 2660766232509888113
+      salto_50: -4111681178098165315
+      salto_51: -8969506630244410045
+      salto_52: -1537404193209241773
+      salto_53: -2328333705123144110
+      salto_54: -3392934261431537754
+      salto_55: 5618444183638856692
+      salto_56: -5038375188802690443
+      salto_57: 485270904028948336
+      salto_58: -6647773800651858335
+      salto_59: -2753540006428926632
+      salto_6: -8186597611155590068
+      salto_60: 13987721373416261
+      salto_61: -6868923410663316336
+      salto_62: -1168420343420114940
+      salto_63: -1868908584751448672
+      salto_64: 4478534003291206455
+      salto_65: -3655120263554272508
+      salto_66: 1596340093649848564
+      salto_67: -2582823095345256061
+      salto_68: -8682542138711636778
+      salto_69: -8231204796740846702
+      salto_7: -9001618934849657234
+      salto_70: -6487292056726785888
+      salto_8: -7911034182714390672
+      salto_9: -139484868333494089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

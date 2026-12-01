@@ -1,0 +1,338 @@
+fileFormatVersion: 2
+guid: 1dab27c06dd4b6c4283d5bad1c518d4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 977024178516140977
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_0
+  - first:
+      213: -2546788188617827857
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_1
+  - first:
+      213: -8198750232827698268
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_2
+  - first:
+      213: 6004230157792194992
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_3
+  - first:
+      213: 6659668078282761075
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_4
+  - first:
+      213: -9187978164220473898
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_5
+  - first:
+      213: 7568324327231639323
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_6
+  - first:
+      213: 8834761291063100828
+    second: sprite-animation-64x64-8f-sheet(18)-transparent_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 132
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b32c6950561f8d00800000000000000
+      internalID: 977024178516140977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 132
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9164bc2adf7acd0800000000000000
+      internalID: -2546788188617827857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 132
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a367222a10383e80800000000000000
+      internalID: -8198750232827698268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 68
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b134e8448f435350800000000000000
+      internalID: 6004230157792194992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 68
+        width: 45
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736d0035d4eb6c50800000000000000
+      internalID: 6659668078282761075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_5
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 68
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddc7952a8ebd7080800000000000000
+      internalID: -9187978164220473898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fc69d70e6180960800000000000000
+      internalID: 7568324327231639323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite-animation-64x64-8f-sheet(18)-transparent_7
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 4
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95003de5906b9a70800000000000000
+      internalID: 8834761291063100828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sprite-animation-64x64-8f-sheet(18)-transparent_0: 977024178516140977
+      sprite-animation-64x64-8f-sheet(18)-transparent_1: -2546788188617827857
+      sprite-animation-64x64-8f-sheet(18)-transparent_2: -8198750232827698268
+      sprite-animation-64x64-8f-sheet(18)-transparent_3: 6004230157792194992
+      sprite-animation-64x64-8f-sheet(18)-transparent_4: 6659668078282761075
+      sprite-animation-64x64-8f-sheet(18)-transparent_5: -9187978164220473898
+      sprite-animation-64x64-8f-sheet(18)-transparent_6: 7568324327231639323
+      sprite-animation-64x64-8f-sheet(18)-transparent_7: 8834761291063100828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
