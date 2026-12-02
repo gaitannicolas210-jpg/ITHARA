@@ -162,7 +162,7 @@ public class PantallaHistoria : MonoBehaviour
         rc.offsetMax = new Vector2(-60f, narracion ? -40f : -88f);
         cuerpo.alignment = narracion ? TextAnchor.MiddleCenter : TextAnchor.UpperLeft;
 
-        Color interior = new Color(0.06f, 0.03f, 0.05f, 0.95f);
+        Color interior = new Color(0.06f, 0.03f, 0.05f, 0.98f);
         Color borde = new Color(h.color.r, h.color.g, h.color.b, 0.9f);
         FontStyle estiloTexto = FontStyle.Normal;
         Color colorTexto = Color.white;
@@ -171,23 +171,23 @@ public class PantallaHistoria : MonoBehaviour
         switch (h.estilo)
         {
             case GuionHistoria.Estilo.Telefono:
-                interior = new Color(0.03f, 0.06f, 0.12f, 0.95f);
+                interior = new Color(0.03f, 0.06f, 0.12f, 0.98f);
                 estiloTexto = FontStyle.Italic;
                 colorTexto = new Color(0.85f, 0.92f, 1f);
                 break;
             case GuionHistoria.Estilo.Interior:
-                interior = new Color(h.color.r * 0.12f, h.color.g * 0.12f, h.color.b * 0.12f, 0.95f);
+                interior = new Color(h.color.r * 0.12f, h.color.g * 0.12f, h.color.b * 0.12f, 0.98f);
                 estiloTexto = FontStyle.Italic;
                 colorTexto = Color.Lerp(Color.white, h.color, 0.45f);
                 break;
             case GuionHistoria.Estilo.Lejano:
-                interior = new Color(0.08f, 0.01f, 0.02f, 0.95f);
+                interior = new Color(0.08f, 0.01f, 0.02f, 0.98f);
                 estiloTexto = FontStyle.BoldAndItalic;
                 colorTexto = h.color;
                 tamano = 56;
                 break;
             case GuionHistoria.Estilo.Narracion:
-                interior = new Color(0.02f, 0.02f, 0.02f, 0.88f);
+                interior = new Color(0.02f, 0.02f, 0.02f, 0.98f);
                 borde = new Color(0.45f, 0.42f, 0.4f, 0.7f);
                 estiloTexto = FontStyle.Italic;
                 colorTexto = h.color;

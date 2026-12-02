@@ -7,8 +7,8 @@ using UnityEngine.SceneManagement;
 //
 // Prólogo (las tres etapas del relicario):
 //   - Al empezar: mensaje de voz de Adrian Voss.
-//   - Etapa 2: el altar con dos pedestales (el Ojo de Ithara y la llave) y la alarma.
-//   - Etapa 3: encuentro con el Sumo Sacerdote y los adoradores, que lo dejan ir.
+//   - Etapa 3 (la guarida del culto): al entrar, el altar con dos pedestales (el Ojo de Ithara y la llave) y la alarma;
+//     más adelante en la misma guarida, el Sumo Sacerdote y los adoradores lo encuentran y lo dejan ir.
 //   - Portal final: la trampa, el Ojo roto, la fisura y el título TEMPORA (con la pantalla en negro).
 // Tempora, niveles 1 a 5 (se reconocen por los fondos de los mapas, ver la tabla "Niveles"):
 //   - Título y diálogo de entrada de cada nivel. Nivel 1: la bestia con reloj.
@@ -42,6 +42,9 @@ public class Historia : MonoBehaviour
     }
 
     private const string EscenaMenu = "MenuInicio";
+    // El Sumo Sacerdote mide esto por la altura visible de Michael (en la escena del encuentro y en la silueta).
+    // Los discípulos (adoradores) miden lo mismo que Michael.
+    private const float AltoSumo = 2.6f;
 
     private static Historia instancia;
 
@@ -62,8 +65,8 @@ public class Historia : MonoBehaviour
     // Etapas del prólogo
     private bool hayPrologo;
     private Bounds prologo;
-    private bool hayEtapa2, hayEtapa3;
-    private Bounds etapa2, etapa3;
+    private bool hayEtapa3;
+    private Bounds etapa3; // La guarida del culto (Prologo-3 y prologo-3-2)
 
     private VidaPersonaje jugador;
     private Rigidbody2D rbJugador;
@@ -185,11 +188,7 @@ public class Historia : MonoBehaviour
             if (nombre.Contains("prologo") || nombre.Contains("progolo"))
             {
                 Sumar(ref prologo, ref hayPrologo, b);
-                if (nombre.Contains("progolo-2") || nombre.Contains("prologo-2"))
-                {
-                    Sumar(ref etapa2, ref hayEtapa2, b);
-                }
-                else if (nombre.Contains("prologo-3"))
+                if (nombre.Contains("prologo-3"))
                 {
                     Sumar(ref etapa3, ref hayEtapa3, b);
                 }
@@ -498,8 +497,8 @@ public class Historia : MonoBehaviour
     {
         float x = jugador.transform.position.x;
 
-        // Etapa 2: el altar
-        if (hayEtapa2 && x >= etapa2.min.x && !altarCreado)
+        // Todo pasa en la guarida (etapa 3): primero el altar con las dos reliquias...
+        if (hayEtapa3 && x >= etapa3.min.x && !altarCreado)
         {
             CrearAltar();
         }
@@ -510,12 +509,15 @@ public class Historia : MonoBehaviour
             return;
         }
 
-        // Etapa 3: el encuentro con el Sumo Sacerdote
+        // ...y más adelante, ya con la alarma sonando, los del culto lo encuentran
+        if (!ProgresoHistoria.Tiene("prologo_altar"))
+            return;
+
         if (hayEtapa3 && x >= etapa3.min.x && !encuentroCreado && !ProgresoHistoria.Tiene("prologo_encuentro"))
         {
             CrearEncuentro();
         }
-        if (encuentroCreado && !ProgresoHistoria.Tiene("prologo_encuentro") && x >= posicionEncuentro.x - 4.5f)
+        if (encuentroCreado && !ProgresoHistoria.Tiene("prologo_encuentro") && x >= posicionEncuentro.x - 5f)
         {
             Lanzar(Encuentro());
         }
@@ -524,7 +526,7 @@ public class Historia : MonoBehaviour
     private void CrearAltar()
     {
         altarCreado = true;
-        if (!BuscarSueloCerca(etapa2, etapa2.min.x + 7f, 1f, out Vector2 suelo))
+        if (!BuscarSueloCerca(etapa3, etapa3.min.x + 8f, 1f, out Vector2 suelo))
             return;
 
         float alto = AlturaJugador();
@@ -560,15 +562,18 @@ public class Historia : MonoBehaviour
     private void CrearEncuentro()
     {
         encuentroCreado = true;
-        if (!BuscarSueloCerca(etapa3, etapa3.min.x + 10f, 1f, out Vector2 suelo))
+        // Más adelante dentro de la misma guarida (pasada la mitad)
+        float xEncuentro = Mathf.Lerp(etapa3.min.x, etapa3.max.x, 0.55f);
+        if (!BuscarSueloCerca(etapa3, xEncuentro, 1f, out Vector2 suelo))
             return;
 
-        float alto = AlturaJugador();
+        // Los discípulos miden lo mismo que Michael; el Sumo Sacerdote, bastante más
+        float alto = AlturaVisibleMichael();
         posicionEncuentro = suelo;
 
-        personajesEncuentro.Add(CrearPersonaje("Sumo Sacerdote (escena)", spriteSumo, suelo, alto * 1.25f, true));
-        personajesEncuentro.Add(CrearPersonaje("Adorador (escena)", spriteAdorador, suelo + new Vector2(alto * 0.8f, 0f), alto, true));
-        personajesEncuentro.Add(CrearPersonaje("Adorador (escena)", spriteAdorador, suelo + new Vector2(alto * 1.5f, 0f), alto, true));
+        personajesEncuentro.Add(CrearPersonaje("Sumo Sacerdote (escena)", spriteSumo, suelo, alto * AltoSumo, true));
+        personajesEncuentro.Add(CrearPersonaje("Adorador (escena)", spriteAdorador, suelo + new Vector2(alto * 1.3f, 0f), alto, true));
+        personajesEncuentro.Add(CrearPersonaje("Adorador (escena)", spriteAdorador, suelo + new Vector2(alto * 2.1f, 0f), alto, true));
     }
 
     private IEnumerator Encuentro()
@@ -784,7 +789,7 @@ public class Historia : MonoBehaviour
         {
             Vector3 p = cam.ViewportToWorldPoint(new Vector3(0.82f, 0.62f, 0f));
             p.z = 0f;
-            silueta = CrearSprite("Silueta del Sumo Sacerdote", spriteSumo, p, AlturaJugador() * 1.4f, new Color(0.12f, 0.01f, 0.02f, 0f), false);
+            silueta = CrearSprite("Silueta del Sumo Sacerdote", spriteSumo, p, AlturaVisibleMichael() * AltoSumo, new Color(0.12f, 0.01f, 0.02f, 0f), false);
             SpriteRenderer sr = silueta.GetComponent<SpriteRenderer>();
             sr.sortingOrder = 50;
 
@@ -1024,13 +1029,51 @@ public class Historia : MonoBehaviour
             sr.sortingOrder = spriteJugador.sortingOrder - 1;
         }
 
-        float altoSprite = sprite != null ? sprite.bounds.size.y : 1f;
+        // Se mide la parte visible del dibujo (sin el borde transparente de la imagen), así todos los personajes
+        // se comparan por lo que realmente se ve
+        LimitesVisibles(sprite, out float abajoVisible, out float altoSprite);
         float escala = altoSprite > 0f ? alto / altoSprite : 1f;
         go.transform.localScale = new Vector3(escala, escala, 1f);
 
-        float subir = abajo && sprite != null ? (sprite.bounds.extents.y - sprite.bounds.center.y) * escala : 0f;
+        float subir = abajo ? -abajoVisible * escala : 0f;
         go.transform.position = new Vector3(punto.x, punto.y + subir, 0f);
         return go;
+    }
+
+    // Altura visible (y dónde empieza por abajo) de un sprite, en unidades locales: usa el contorno ajustado del sprite
+    private static void LimitesVisibles(Sprite sprite, out float abajo, out float alto)
+    {
+        abajo = 0f;
+        alto = 1f;
+        if (sprite == null)
+            return;
+
+        Vector2[] vertices = sprite.vertices;
+        if (vertices == null || vertices.Length == 0)
+        {
+            abajo = sprite.bounds.min.y;
+            alto = sprite.bounds.size.y;
+            return;
+        }
+
+        float min = float.PositiveInfinity, max = float.NegativeInfinity;
+        foreach (Vector2 v in vertices)
+        {
+            min = Mathf.Min(min, v.y);
+            max = Mathf.Max(max, v.y);
+        }
+        abajo = min;
+        alto = Mathf.Max(0.01f, max - min);
+    }
+
+    // Altura visible de Michael en el mundo ahora mismo (con su escala del mapa)
+    private float AlturaVisibleMichael()
+    {
+        if (spriteJugador == null || spriteJugador.sprite == null)
+            return AlturaJugador();
+
+        LimitesVisibles(spriteJugador.sprite, out _, out float alto);
+        return alto * Mathf.Abs(spriteJugador.transform.lossyScale.y);
     }
 
     // Personaje quieto de una escena, mirando hacia el jugador (que llega por la izquierda)
