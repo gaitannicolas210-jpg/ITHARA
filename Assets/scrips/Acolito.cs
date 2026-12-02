@@ -3,7 +3,7 @@ using UnityEngine;
 
 // Enemigo cuerpo a cuerpo: patrulla, persigue al jugador y le pega.
 // Sus golpes no se pueden parrear: el parry solo sirve contra proyectiles.
-public class Acolito : MonoBehaviour
+public class Acolito : MonoBehaviour, IJefeHistoria
 {
     [Header("Vida")]
     [SerializeField] private float vidaMaxima = 60f;
@@ -59,6 +59,27 @@ public class Acolito : MonoBehaviour
         filtroRayo = new ContactFilter2D();
         filtroRayo.NoFilter();
         filtroRayo.useTriggers = false; // Ignora zonas trigger (teletransportes, proyectiles, etc.)
+    }
+
+    // --- Uso como jefe de la historia (Historia.cs)
+    public float VidaFraccion => vidaMaxima > 0f ? Mathf.Clamp01(vidaActual / vidaMaxima) : 0f;
+    public bool EstaMuerto => muerto;
+
+    public void ConfigurarJefe(string nombre, float vida)
+    {
+        vidaMaxima = vida;
+        vidaActual = vida;
+    }
+
+    public void ColocarEn(Vector3 posicion)
+    {
+        transform.position = posicion;
+        if (rb != null)
+        {
+            rb.position = posicion;
+            rb.linearVelocity = Vector2.zero;
+        }
+        inicioX = posicion.x;
     }
 
     private void Start()

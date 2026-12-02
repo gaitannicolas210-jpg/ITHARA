@@ -1,7 +1,7 @@
 ﻿using System.Collections;
 using UnityEngine;
 
-public class Enemigo : MonoBehaviour
+public class Enemigo : MonoBehaviour, IJefeHistoria
 {
     [Header("Vida")]
     [SerializeField] private float vidaMaxima = 40f;
@@ -56,6 +56,27 @@ public class Enemigo : MonoBehaviour
         vidaActual = vidaMaxima;
         inicioX = transform.position.x;
         mirandoDerecha = !spriteMiraIzquierda;
+    }
+
+    // --- Uso como jefe de la historia (Historia.cs)
+    public float VidaFraccion => vidaMaxima > 0f ? Mathf.Clamp01(vidaActual / vidaMaxima) : 0f;
+    public bool EstaMuerto => muerto;
+
+    public void ConfigurarJefe(string nombre, float vida)
+    {
+        vidaMaxima = vida;
+        vidaActual = vida;
+    }
+
+    public void ColocarEn(Vector3 posicion)
+    {
+        transform.position = posicion;
+        if (rb != null)
+        {
+            rb.position = posicion;
+            rb.linearVelocity = Vector2.zero;
+        }
+        inicioX = posicion.x;
     }
 
     private void Start()

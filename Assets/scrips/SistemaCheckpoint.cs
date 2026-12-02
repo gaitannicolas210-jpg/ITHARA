@@ -70,6 +70,7 @@ public static class SistemaCheckpoint
         PlayerPrefs.DeleteKey(ClaveGuardado);
         PlayerPrefs.DeleteKey(ClavePosicion);
         PlayerPrefs.Save();
+        ProgresoHistoria.Borrar();
     }
 
     // Recupera la partida guardada en disco (la usa "Continuar" cuando se acaba de abrir el juego)
@@ -81,6 +82,7 @@ public static class SistemaCheckpoint
             return false;
 
         Limpiar();
+        ProgresoHistoria.CargarDeDisco();
 
         string[] lineas = datos.Split('\n');
         string actual = lineas[0];

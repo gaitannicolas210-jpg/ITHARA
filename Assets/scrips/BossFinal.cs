@@ -6,7 +6,7 @@ using UnityEngine.UI;
 // De cerca pega con la mano (cuerpo a cuerpo) y de lejos lanza orbes de magia roja (que se pueden devolver con el parry).
 // Con la mitad de la vida entra en fase 2: se mueve y ataca más rápido y lanza tres orbes a la vez.
 // Se crea con Herramientas > Crear Boss Final.
-public class BossFinal : MonoBehaviour
+public class BossFinal : MonoBehaviour, IJefeHistoria
 {
     [Header("Vida")]
     [SerializeField] private float vidaMaxima = 400f;
@@ -82,6 +82,27 @@ public class BossFinal : MonoBehaviour
 
         vidaActual = vidaMaxima;
         mirandoDerecha = !spriteMiraIzquierda;
+    }
+
+    // --- Uso como jefe de la historia (Historia.cs)
+    public float VidaFraccion => vidaMaxima > 0f ? Mathf.Clamp01(vidaActual / vidaMaxima) : 0f;
+    public bool EstaMuerto => muerto;
+
+    public void ConfigurarJefe(string nombre, float vida)
+    {
+        nombreJefe = nombre;
+        vidaMaxima = vida;
+        vidaActual = vida;
+    }
+
+    public void ColocarEn(Vector3 posicion)
+    {
+        transform.position = posicion;
+        if (rb != null)
+        {
+            rb.position = posicion;
+            rb.linearVelocity = Vector2.zero;
+        }
     }
 
     private void Start()
