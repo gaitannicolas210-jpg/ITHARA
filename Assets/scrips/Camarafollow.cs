@@ -14,15 +14,17 @@ public class Camarafollow : MonoBehaviour
     // Si el personaje cambia de tamaño (EscalaPorMapa), la cámara se aleja un poco cuando es más grande. Desmárcalo para un zoom fijo.
     [SerializeField] private bool zoomSegunTamanoPersonaje = true;
 
-    [Header("Mapa (límites automáticos)")]
-    // Si se asigna, mientras el jugador está dentro de este mapa la cámara nunca muestra nada fuera de él
-    // (si el mapa es más pequeño que la vista, la cámara se acerca). Fuera del mapa usa los límites de abajo.
-    [SerializeField] private SpriteRenderer fondoMapa;
-    // Varios mapas puestos uno al lado del otro: la cámara se limita al conjunto de todos ellos
-    [SerializeField] private SpriteRenderer[] fondosMapa;
+    [Header("Niveles (límites automáticos)")]
+    // La cámara detecta sola los niveles (ver NivelesDelMundo) y nunca muestra nada fuera del nivel en el que está el jugador:
+    // ni el vacío de los bordes ni el mapa siguiente antes de cruzar el portal.
+    [SerializeField] private bool limitarAlNivel = true;
 
-    [Header("Fuera de esos mapas")]
-    // true: donde no hay mapa registrado arriba (el prólogo, por ejemplo) la cámara solo sigue al personaje, sin límites.
+    // Ya no hacen falta (los niveles se detectan solos). Se conservan para que las herramientas viejas del menú sigan funcionando.
+    [HideInInspector] [SerializeField] private SpriteRenderer fondoMapa;
+    [HideInInspector] [SerializeField] private SpriteRenderer[] fondosMapa;
+
+    [Header("Fuera de los niveles")]
+    // true: donde no hay ningún mapa la cámara solo sigue al personaje, sin límites.
     // false: usa los límites de abajo.
     [SerializeField] private bool seguirLibreFueraDeMapas = true;
 
@@ -39,6 +41,7 @@ public class Camarafollow : MonoBehaviour
     private Camera cam;
     private float tamanoInicial;
     private bool primerCuadro = true;
+    private int nivelActual = -1; // Se conserva aunque el jugador salga un momento del mapa (por ejemplo, al caer)
 
     // Zoom actual: el del Inspector, o el que traía la cámara si se deja en 0
     private float tamanoOriginal
@@ -63,6 +66,7 @@ public class Camarafollow : MonoBehaviour
     public void Reencuadrar()
     {
         primerCuadro = true;
+        nivelActual = -1; // El nivel se vuelve a buscar desde la nueva posición
     }
 
     private void LateUpdate()
@@ -73,14 +77,24 @@ public class Camarafollow : MonoBehaviour
         // Posición calculada respecto al jugador
         Vector3 posicionDeseada = objetivo.position + offset;
 
-        Bounds mapa;
-        bool usaMapa = cam != null && ObtenerLimitesMapa(out mapa) && JugadorDentro(mapa);
-
-        if (usaMapa)
+        if (limitarAlNivel && cam != null)
         {
-            ObtenerLimitesMapa(out mapa);
+            int nivel = NivelesDelMundo.NivelEn(objetivo.position, nivelActual);
+            if (nivel >= 0)
+            {
+                nivelActual = nivel;
+            }
+        }
+        else
+        {
+            nivelActual = -1;
+        }
 
-            // Si el mapa es más angosto o bajo que la vista normal, se acerca la cámara para no mostrar nada de afuera
+        if (nivelActual >= 0 && nivelActual < NivelesDelMundo.Niveles.Count)
+        {
+            Bounds mapa = NivelesDelMundo.Niveles[nivelActual].limites;
+
+            // Si el nivel es más angosto o bajo que la vista normal, se acerca la cámara para no mostrar nada de afuera
             float tamanoMaximo = Mathf.Min(mapa.extents.y, mapa.extents.x / cam.aspect);
             cam.orthographicSize = Mathf.Min(tamanoOriginal, tamanoMaximo);
 
@@ -88,7 +102,17 @@ public class Camarafollow : MonoBehaviour
             float mitadAncho = mitadAlto * cam.aspect;
 
             posicionDeseada.x = Mathf.Clamp(posicionDeseada.x, mapa.min.x + mitadAncho, mapa.max.x - mitadAncho);
-            posicionDeseada.y = Mathf.Clamp(posicionDeseada.y, mapa.min.y + mitadAlto, mapa.max.y - mitadAlto);
+
+            // Arriba y abajo: solo hasta donde llegan los mapas que se ven en este tramo (los mapas vecinos pueden tener otra altura)
+            float abajo = mapa.min.y;
+            float arriba = mapa.max.y;
+            if (NivelesDelMundo.AlturaVisible(nivelActual, posicionDeseada.x - mitadAncho, posicionDeseada.x + mitadAncho, out float a, out float b)
+                && b - a >= mitadAlto * 2f)
+            {
+                abajo = a;
+                arriba = b;
+            }
+            posicionDeseada.y = Mathf.Clamp(posicionDeseada.y, abajo + mitadAlto, arriba - mitadAlto);
         }
         else
         {
@@ -125,45 +149,5 @@ public class Camarafollow : MonoBehaviour
         // Desplazamiento suave (en el primer cuadro se coloca directo, así el juego empieza ya encuadrado en el jugador)
         transform.position = primerCuadro ? posicionDeseada : Vector3.Lerp(transform.position, posicionDeseada, suavizado);
         primerCuadro = false;
-    }
-
-    // Une los límites de todos los mapas asignados (uno o varios)
-    private bool ObtenerLimitesMapa(out Bounds limites)
-    {
-        bool hay = false;
-        limites = new Bounds();
-
-        if (fondoMapa != null && fondoMapa.sprite != null)
-        {
-            limites = fondoMapa.bounds;
-            hay = true;
-        }
-
-        if (fondosMapa != null)
-        {
-            foreach (SpriteRenderer fondo in fondosMapa)
-            {
-                if (fondo == null || fondo.sprite == null)
-                    continue;
-
-                if (!hay)
-                {
-                    limites = fondo.bounds;
-                    hay = true;
-                }
-                else
-                {
-                    limites.Encapsulate(fondo.bounds);
-                }
-            }
-        }
-
-        return hay;
-    }
-
-    private bool JugadorDentro(Bounds mapa)
-    {
-        Vector3 p = objetivo.position;
-        return p.x >= mapa.min.x && p.x <= mapa.max.x && p.y >= mapa.min.y - 1f && p.y <= mapa.max.y + 1f;
     }
 }

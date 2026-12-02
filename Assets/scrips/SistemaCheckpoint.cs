@@ -9,6 +9,7 @@ using UnityEngine;
 public static class SistemaCheckpoint
 {
     private const string ClaveGuardado = "ithara_puntos_de_viaje";
+    private const string ClavePosicion = "ithara_checkpoint_posicion"; // Último lugar de reaparición (punto de viaje o entrada de nivel)
 
     private static readonly List<string> orden = new List<string>();
     private static readonly Dictionary<string, Vector3> posiciones = new Dictionary<string, Vector3>();
@@ -21,7 +22,7 @@ public static class SistemaCheckpoint
     public static IReadOnlyList<string> Activados => orden;
 
     // true si hay una partida que se puede continuar (en memoria o guardada en disco)
-    public static bool HayGuardado => TienePunto || PlayerPrefs.HasKey(ClaveGuardado);
+    public static bool HayGuardado => TienePunto || PlayerPrefs.HasKey(ClaveGuardado) || PlayerPrefs.HasKey(ClavePosicion);
 
     public static bool EstaActivado(string id)
     {
@@ -40,11 +41,34 @@ public static class SistemaCheckpoint
         Guardar();
     }
 
+    // Mapas en los que ya se guardó checkpoint en esta partida (para guardar solo la primera vez que se llega a cada uno)
+    private static readonly HashSet<string> mapasVisitados = new HashSet<string>();
+
+    public static bool MapaVisitado(string id)
+    {
+        return mapasVisitados.Contains(id);
+    }
+
+    public static void MarcarMapaVisitado(string id)
+    {
+        mapasVisitados.Add(id);
+    }
+
+    // Checkpoint de nivel: al llegar a un nivel nuevo se reaparece en su entrada.
+    // No es un punto de viaje (no sale en el menú de viaje), solo cambia dónde reaparece el jugador al morir.
+    public static void RegistrarNivel(Vector3 posicion)
+    {
+        Posicion = posicion;
+        TienePunto = true;
+        Guardar();
+    }
+
     // Empieza una partida nueva: olvida todos los puntos, también los guardados en disco
     public static void Borrar()
     {
         Limpiar();
         PlayerPrefs.DeleteKey(ClaveGuardado);
+        PlayerPrefs.DeleteKey(ClavePosicion);
         PlayerPrefs.Save();
     }
 
@@ -52,7 +76,8 @@ public static class SistemaCheckpoint
     public static bool CargarDeDisco()
     {
         string datos = PlayerPrefs.GetString(ClaveGuardado, "");
-        if (string.IsNullOrEmpty(datos))
+        bool hayPosicion = LeerVector(PlayerPrefs.GetString(ClavePosicion, ""), out Vector3 ultimaPosicion);
+        if (string.IsNullOrEmpty(datos) && !hayPosicion)
             return false;
 
         Limpiar();
@@ -80,6 +105,13 @@ public static class SistemaCheckpoint
             Anotar(actual, posiciones[actual]);
         }
 
+        // El último lugar de reaparición guardado manda (puede ser la entrada de un nivel, más nueva que el último punto de viaje)
+        if (hayPosicion)
+        {
+            Posicion = ultimaPosicion;
+            TienePunto = true;
+        }
+
         return TienePunto;
     }
 
@@ -98,6 +130,8 @@ public static class SistemaCheckpoint
 
     private static void Guardar()
     {
+        PlayerPrefs.SetString(ClavePosicion, EscribirVector(Posicion));
+
         StringBuilder texto = new StringBuilder();
         texto.Append(Actual).Append('\n');
 
@@ -114,10 +148,35 @@ public static class SistemaCheckpoint
         PlayerPrefs.Save();
     }
 
+    private static string EscribirVector(Vector3 p)
+    {
+        return p.x.ToString("R", CultureInfo.InvariantCulture) + "\t"
+            + p.y.ToString("R", CultureInfo.InvariantCulture) + "\t"
+            + p.z.ToString("R", CultureInfo.InvariantCulture);
+    }
+
+    private static bool LeerVector(string texto, out Vector3 p)
+    {
+        p = Vector3.zero;
+        string[] campos = texto.Split('\t');
+        if (campos.Length != 3)
+            return false;
+
+        if (float.TryParse(campos[0], NumberStyles.Float, CultureInfo.InvariantCulture, out float x)
+            && float.TryParse(campos[1], NumberStyles.Float, CultureInfo.InvariantCulture, out float y)
+            && float.TryParse(campos[2], NumberStyles.Float, CultureInfo.InvariantCulture, out float z))
+        {
+            p = new Vector3(x, y, z);
+            return true;
+        }
+        return false;
+    }
+
     private static void Limpiar()
     {
         orden.Clear();
         posiciones.Clear();
+        mapasVisitados.Clear();
         TienePunto = false;
         Posicion = Vector3.zero;
         Actual = null;
