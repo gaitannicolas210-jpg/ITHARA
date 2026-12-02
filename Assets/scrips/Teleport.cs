@@ -65,7 +65,11 @@ public class Teleport : MonoBehaviour
     // Mueve la posición del personaje a la posición del Punto B y le quita la velocidad
     private void Mover(Rigidbody2D rb, Transform jugador)
     {
+        Vector3 desde = jugador.position;
         jugador.position = destinoB.position;
+
+        // Si el portal lleva a otro nivel, su entrada queda como checkpoint (al morir se reaparece ahí)
+        NivelesDelMundo.AlTeletransportar(desde, destinoB.position);
 
         if (rb != null)
         {
